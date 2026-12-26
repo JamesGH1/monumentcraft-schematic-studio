@@ -1,0 +1,19 @@
+{
+  "CORE": {"block": "minecraft:pearlescent_froglight"},
+  "EDGE": {"block": "minecraft:polished_deepslate"},
+  "FLOOR": {"block": "minecraft:smooth_stone"},
+  "FLOOR_LINE": {"block": "minecraft:polished_andesite"},
+  "GLASS": {"block": "minecraft:light_blue_stained_glass"},
+  "INLAY": {"block": "minecraft:dark_prismarine"},
+  "LAMP": {"block": "minecraft:lantern"},
+  "LIGHT": {"block": "minecraft:sea_lantern"},
+  "RAIL": {"wall": "minecraft:deepslate_tile_wall"},
+  "RIB": {"block": "minecraft:waxed_oxidized_cut_copper"},
+  "STRUCTURE": {"block": "minecraft:deepslate_tiles"},
+  "TOWER": {"block": "minecraft:tuff_bricks"},
+  "TRIM": {
+    "block": "minecraft:polished_deepslate",
+    "slab": "minecraft:polished_deepslate_slab",
+    "stairs": "minecraft:polished_deepslate_stairs"
+  }
+}

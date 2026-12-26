@@ -1,0 +1,22 @@
+#!/bin/sh
+# Everything in one go: gets what is missing, checks it, makes four big sample builds when there is no design yet, and
+# prints the link that lets a browser in. The studio then runs in the background; to stop it:
+#     systemctl --user stop schematic-studio-3790
+set -e
+cd "$(dirname "$0")"
+for program in git uv node npm bwrap systemd-run; do
+    command -v "$program" >/dev/null || { echo "Please install first: $program (README, Start it)"; exit 1; }
+done
+if [ "$(node -p 'parseInt(process.versions.node)')" -lt 24 ]; then
+    echo "Node 24 or newer is needed; this is $(node --version)."
+    exit 1
+fi
+uv sync --quiet
+if [ -z "$(find web/dist/index.html -newer web/package-lock.json 2>/dev/null)" ] ||
+    [ -n "$(find web/src web/index.html -newer web/dist/index.html)" ]; then
+    echo "Building the page"
+    (cd web && npm ci --loglevel=error --no-audit --no-fund --no-progress --no-update-notifier >/dev/null && npm run --silent build >/dev/null)
+fi
+.venv/bin/studio check
+ls "${STUDIO_DESIGNS:-$HOME/schematics}"/*/design.json >/dev/null 2>&1 || .venv/bin/studio demo
+.venv/bin/studio link

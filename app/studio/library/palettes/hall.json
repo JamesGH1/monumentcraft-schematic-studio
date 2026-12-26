@@ -1,0 +1,32 @@
+{
+  "BASE": {
+    "block": "minecraft:stone_bricks",
+    "slab": "minecraft:stone_brick_slab",
+    "stairs": "minecraft:stone_brick_stairs"
+  },
+  "BELL": {"block": "minecraft:bell[attachment=ceiling]"},
+  "CLOCK": {"block": "minecraft:smooth_quartz"},
+  "COLUMN": {"pillar": "minecraft:quartz_pillar"},
+  "DOOR": {"door": "minecraft:dark_oak_door"},
+  "FLOOR": {"block": "minecraft:dark_oak_planks"},
+  "GLASS": {"pane": "minecraft:light_blue_stained_glass_pane"},
+  "HAND": {"block": "minecraft:black_concrete"},
+  "IRON": {"fence": "minecraft:dark_oak_fence", "pane": "minecraft:iron_bars"},
+  "RAIL": {"wall": "minecraft:sandstone_wall"},
+  "ROOF": {
+    "block": "minecraft:deepslate_tiles",
+    "slab": "minecraft:deepslate_tile_slab",
+    "stairs": "minecraft:deepslate_tile_stairs"
+  },
+  "SPIRE": {
+    "block": "minecraft:waxed_oxidized_cut_copper",
+    "slab": "minecraft:waxed_oxidized_cut_copper_slab",
+    "stairs": "minecraft:waxed_oxidized_cut_copper_stairs"
+  },
+  "TRIM": {
+    "block": "minecraft:smooth_sandstone",
+    "slab": "minecraft:smooth_sandstone_slab",
+    "stairs": "minecraft:smooth_sandstone_stairs"
+  },
+  "WALL": {"block": "minecraft:bricks"}
+}

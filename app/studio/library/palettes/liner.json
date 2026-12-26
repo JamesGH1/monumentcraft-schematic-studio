@@ -1,0 +1,22 @@
+{
+  "BOAT": {"block": "minecraft:white_concrete"},
+  "BOTTOM": {"block": "minecraft:red_terracotta"},
+  "CANVAS": {"block": "minecraft:white_wool"},
+  "DAVIT": {"block": "minecraft:iron_bars"},
+  "DECK": {"block": "minecraft:birch_planks"},
+  "FILL": {"block": "minecraft:stone"},
+  "FLOOR": {"block": "minecraft:spruce_planks"},
+  "FUNNEL": {"block": "minecraft:yellow_terracotta"},
+  "FUNNEL_TOP": {"block": "minecraft:black_concrete"},
+  "GLASS": {"block": "minecraft:light_blue_stained_glass"},
+  "GOLD": {"block": "minecraft:yellow_terracotta"},
+  "HATCH": {"block": "minecraft:brown_terracotta"},
+  "HULL": {"block": "minecraft:black_concrete"},
+  "MAST": {"pillar": "minecraft:stripped_oak_log"},
+  "PORTHOLE": {"block": "minecraft:gray_stained_glass"},
+  "RAIL": {"pane": "minecraft:iron_bars"},
+  "ROOF": {"block": "minecraft:light_gray_concrete"},
+  "SCREW": {"block": "minecraft:waxed_cut_copper"},
+  "WHITE": {"block": "minecraft:white_concrete"},
+  "WINDOW": {"block": "minecraft:gray_stained_glass"}
+}

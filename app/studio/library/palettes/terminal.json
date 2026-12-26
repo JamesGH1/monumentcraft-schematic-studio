@@ -1,0 +1,38 @@
+{
+  "BALLAST": {"block": "minecraft:tuff"},
+  "BALLAST_DARK": {"block": "minecraft:cobbled_deepslate"},
+  "BASE": {"block": "minecraft:stone_bricks"},
+  "CLOCK": {"block": "minecraft:white_concrete"},
+  "DOOR": {"door": "minecraft:dark_oak_door"},
+  "EDGE": {"block": "minecraft:polished_diorite"},
+  "GLASS": {"block": "minecraft:glass", "pane": "minecraft:light_gray_stained_glass_pane"},
+  "HAND": {"block": "minecraft:black_concrete"},
+  "IRON": {
+    "block": "minecraft:dark_prismarine",
+    "slab": "minecraft:dark_prismarine_slab",
+    "stairs": "minecraft:dark_prismarine_stairs"
+  },
+  "LAMP": {"fence": "minecraft:dark_oak_fence"},
+  "LEAVES": {"block": "minecraft:oak_leaves"},
+  "LIGHT": {"block": "minecraft:lantern"},
+  "PAVING": {"block": "minecraft:smooth_stone"},
+  "RAILS": {"block": "minecraft:rail[shape=north_south]"},
+  "ROOF": {
+    "block": "minecraft:deepslate_tiles",
+    "slab": "minecraft:deepslate_tile_slab",
+    "stairs": "minecraft:deepslate_tile_stairs"
+  },
+  "SPIRE": {
+    "block": "minecraft:waxed_oxidized_cut_copper",
+    "slab": "minecraft:waxed_oxidized_cut_copper_slab",
+    "stairs": "minecraft:waxed_oxidized_cut_copper_stairs"
+  },
+  "TRAIN": {"block": "minecraft:red_terracotta"},
+  "TRIM": {
+    "block": "minecraft:smooth_quartz",
+    "slab": "minecraft:smooth_quartz_slab",
+    "stairs": "minecraft:smooth_quartz_stairs"
+  },
+  "TRUNK": {"pillar": "minecraft:oak_log"},
+  "WALL": {"block": "minecraft:smooth_sandstone"}
+}

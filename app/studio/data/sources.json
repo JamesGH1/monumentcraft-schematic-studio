@@ -1,0 +1,69 @@
+{
+ "source": "https://github.com/misode/mcmeta (tags <version>-summary)",
+ "fetched": "2026-12-13",
+ "versions": {
+  "1.21.11": {
+   "tag": "1.21.11-summary",
+   "commit": "c976eb3b2cfcb9f205171527dec46b266afa3ac9",
+   "data_version": 4671,
+   "game_sha1": "3f42d3ea921915b36c581a435ed03683a7023fb1",
+   "release_time": "2025-12-09T12:23:30+00:00",
+   "files": {
+    "blocks": "https://raw.githubusercontent.com/misode/mcmeta/c976eb3b2cfcb9f205171527dec46b266afa3ac9/blocks/data.min.json",
+    "registries": "https://raw.githubusercontent.com/misode/mcmeta/c976eb3b2cfcb9f205171527dec46b266afa3ac9/registries/data.min.json",
+    "version": "https://raw.githubusercontent.com/misode/mcmeta/c976eb3b2cfcb9f205171527dec46b266afa3ac9/version.json"
+   },
+   "sha256": {
+    "blocks": "178a12096f59f863758a6c685e5eb6de38721b376a30a30383e171d0799f3ee7",
+    "registries": "7efb184902cfef62b431bc9826ebcbcde2c23746e5624326ffcf922e15cf28f9"
+   },
+   "counts": {
+    "blocks": 1166,
+    "block_registry": 1166,
+    "items": 1505
+   }
+  },
+  "26.1.2": {
+   "tag": "26.1.2-summary",
+   "commit": "805b8ac25af336a444125f325c33b768af0c8bb3",
+   "data_version": 4790,
+   "game_sha1": "dd6fd47eec3ac2d46b4f805e003f1a421ed8a3f7",
+   "release_time": "2026-04-09T10:12:23+00:00",
+   "files": {
+    "blocks": "https://raw.githubusercontent.com/misode/mcmeta/805b8ac25af336a444125f325c33b768af0c8bb3/blocks/data.min.json",
+    "registries": "https://raw.githubusercontent.com/misode/mcmeta/805b8ac25af336a444125f325c33b768af0c8bb3/registries/data.min.json",
+    "version": "https://raw.githubusercontent.com/misode/mcmeta/805b8ac25af336a444125f325c33b768af0c8bb3/version.json"
+   },
+   "sha256": {
+    "blocks": "e1e4479da29e4a6679e230a94f73b3e61beb1926f7967c23172dc376f812a48f",
+    "registries": "34cb17845634fe4e721db2819f8b2065c4108a4c60c890649ccbd2317530e3cd"
+   },
+   "counts": {
+    "blocks": 1168,
+    "block_registry": 1168,
+    "items": 1506
+   }
+  },
+  "26.3": {
+   "tag": "26.3-summary",
+   "commit": "d96c75fec200c4580dd75e033a76341521165461",
+   "data_version": 5023,
+   "game_sha1": "96c00d95a31328714d3811cfade2804bb050e455",
+   "release_time": "2026-09-15T11:23:02+00:00",
+   "files": {
+    "blocks": "https://raw.githubusercontent.com/misode/mcmeta/d96c75fec200c4580dd75e033a76341521165461/blocks/data.min.json",
+    "registries": "https://raw.githubusercontent.com/misode/mcmeta/d96c75fec200c4580dd75e033a76341521165461/registries/data.min.json",
+    "version": "https://raw.githubusercontent.com/misode/mcmeta/d96c75fec200c4580dd75e033a76341521165461/version.json"
+   },
+   "sha256": {
+    "blocks": "7095ffef447fd37fd4442a3d3d4293008d7b079093486a036ad53dcbc28ffa2d",
+    "registries": "4ca34491de91f5cc6e7a46b40c39fa7b05f15531cb485f9bdba2042d5ad480a8"
+   },
+   "counts": {
+    "blocks": 1286,
+    "block_registry": 1286,
+    "items": 1658
+   }
+  }
+ }
+}

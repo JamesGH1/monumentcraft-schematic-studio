@@ -1,0 +1,39 @@
+[Unit]
+Description=MonumentCraft Schematic Studio (web page and AI tools)
+
+[Service]
+ExecStart=%h/monumentcraft-schematic-studio/app/.venv/bin/python -I -m studio.cli serve
+Restart=on-failure
+RestartSec=5
+# On stop only the studio itself is told; a commit that git is writing just then may finish. Long enough to commit
+# every open design.
+KillMode=mixed
+TimeoutStopSec=60
+
+# The machine may have other things to do. Generators and pictures run in scopes with caps of
+# their own, outside this one. No MemoryHigh: near it everything only gets slow, and nobody sees why.
+MemoryMax=2G
+MemorySwapMax=0
+TasksMax=256
+LimitNOFILE=4096
+CPUWeight=50
+OOMScoreAdjust=500
+UMask=0077
+
+# The system and the home folder are read-only, but for what the studio writes.
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/schematics
+CacheDirectory=schematic-studio
+ConfigurationDirectory=schematic-studio
+ConfigurationDirectoryMode=0700
+ReadWritePaths=%t
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_NETLINK
+RestrictRealtime=yes
+LockPersonality=yes
+NoNewPrivileges=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=default.target
